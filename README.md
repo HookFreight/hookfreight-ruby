@@ -1,6 +1,6 @@
 # hookfreight-ruby
 
-Official Ruby SDK for [HookFreight](https://hookfreight.com).
+Official Ruby SDK for [Hookfreight](https://hookfreight.com).
 
 ## Installation
 
@@ -27,7 +27,7 @@ puts deliveries
 - Endpoints: list/create/get/update/delete
 - Events: list/get/list_by_endpoint/replay
 - Deliveries: list/list_by_event/retry/queue_stats
-- HookFreight Cloud and self-hosted usage
+- Hookfreight Cloud and self-hosted usage
 - API and network error classes
 
 ## License
